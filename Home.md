@@ -8,7 +8,7 @@ Welcome to the Nerds wiki!
 | CCID  | Github Username|
 | ------------- | ------------- |
 | jwan3  | Maia580  |
-| akeshta  | Content Cell  |
+| akeshta  | pr0d1gypumkn  |
 | abinoy  | Content Cell  |
 | qingqiu  | qq815101 |
 | suyeon6  | sopiakim  |
