@@ -10,7 +10,7 @@ Welcome to the Nerds wiki!
 | jwan3  | Maia580  |
 | akeshta  | Content Cell  |
 | abinoy  | Content Cell  |
-| qingqiu  | Content Cell  |
+| qingqiu  | qq815101 |
 | suyeon6  | Content Cell  |
 | fgbonill  | toBFrank  |
 
