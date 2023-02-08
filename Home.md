@@ -9,7 +9,7 @@ Welcome to the Nerds wiki!
 | ------------- | ------------- |
 | jwan3  | Maia580  |
 | akeshta  | pr0d1gypumkn  |
-| abinoy  | Content Cell  |
+| abinoy  | aarongeo1  |
 | qingqiu  | qq815101 |
 | suyeon6  | sopiakim  |
 | fgbonill  | toBFrank  |
