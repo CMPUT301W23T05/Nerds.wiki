@@ -11,7 +11,7 @@ Welcome to the Nerds wiki!
 | akeshta  | Content Cell  |
 | abinoy  | Content Cell  |
 | qingqiu  | qq815101 |
-| suyeon6  | suyeon6  |
+| suyeon6  | sopiakim  |
 | fgbonill  | toBFrank  |
 
 ### Meetings
