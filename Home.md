@@ -12,7 +12,7 @@ Welcome to the Nerds wiki!
 | abinoy  | Content Cell  |
 | qingqiu  | Content Cell  |
 | suyeon6  | Content Cell  |
-| FRANCOCCID  | Content Cell  |
+| fgbonill  | toBFrank  |
 
 ### Meetings
 * [Meeting 1](https://github.com/CMPUT301W23T05/Nerds/wiki/Meeting-Minutes-1:-Feburary-8,-2023)
