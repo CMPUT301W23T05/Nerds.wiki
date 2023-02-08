@@ -27,6 +27,6 @@ Welcome to the Nerds wiki!
   - (add) Storyboard - diagram app layout
   - [CRC Cards: CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
 
-
+* Part 3:
 
 
