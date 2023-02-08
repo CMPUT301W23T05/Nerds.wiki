@@ -15,13 +15,17 @@ Welcome to the Nerds wiki!
 | FRANCOCCID  | Content Cell  |
 
 ### Meetings
-* 
+* [Meeting 1](https://github.com/CMPUT301W23T05/Nerds/wiki/Meeting-Minutes-1:-Feburary-8,-2023)
 
-
-
-
-Part 2:
-[CRC Cards: CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
+### Project Milestones
+* Part 1: 
+  - add team.txt
+* Part 2:
+  - (add) Product Backlog - lists all user stories
+  - (add) Addressing feedback
+  - (add) Kanban board - tracks user stories in progress
+  - (add) Storyboard - diagram app layout
+  - [CRC Cards: CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
 
 
 
