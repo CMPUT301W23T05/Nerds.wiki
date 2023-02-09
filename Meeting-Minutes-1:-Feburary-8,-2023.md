@@ -18,3 +18,19 @@ Members attending:
   - Franco and Suyeon working on backlog
   - Jing and Steven working on CRC cards
   - Everyone were a part of using and making the github repository
+
+Things to do:
+- Product Backlog
+  - Add story pts (1, 2, 3, 5, 8} to estimat eamt. of time of each task
+  - Add description for each task
+  - Choose + assign tasks to be done for midway checkpt.
+- CRC Cards
+  - make it editable
+- Storyboard/interface
+  - Interface == pages
+  - Storyboard == how pages connect to each other
+
+Weekly meetings on Monday at 3pm
+
+For next week:
+ - get started on Project Part 3
