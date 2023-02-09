@@ -13,6 +13,7 @@ Members attending:
 ## Takeaways
 * Document your meeting minutes, along with questions asked and solved
 * Keep track of questions to be asked!
+   Divided into groups of two and divded the tasks as follows:
   - Ahmed and Aaron working on storyboard/interface
   - Franco and Suyeon working on backlog
   - Jing and Steven working on CRC cards
