@@ -21,11 +21,11 @@ Welcome to the Nerds wiki!
 * Part 1: 
   - add team.txt
 * Part 2:
-  - (add) Product Backlog - lists all user stories
+  - [Product Backlog - lists all user stories](https://github.com/orgs/CMPUT301W23T05/projects/1)
   - (add) Addressing feedback
   - (add) Kanban board - tracks user stories in progress
   - (add) Storyboard - diagram app layout
-  - [CRC Cards: CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
+  - [CRC Cards - CRC Cards for user stories](https://github.com/CMPUT301W23T05/Nerds/wiki/Part-2:-CRC-Cards)
 
 * Part 3:
 
