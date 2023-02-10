@@ -21,8 +21,8 @@ Members attending:
 
 Things to do:
 - Product Backlog
-  - Add story pts (1, 2, 3, 5, 8} to estimat eamt. of time of each task
-  - Add description for each task
+  - Add story pts (1, 2, 3, 5, 8} to estimate amt. of time of each task
+  - Add acceptance criteria for each task
   - Choose + assign tasks to be done for midway checkpt.
 - CRC Cards
   - make it editable
