@@ -61,8 +61,9 @@
 ### System
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
-| Prompts QR collector for the photo of the object scanned| QR collector |
-| Show Unique username | Account |
-| Display Contact information | Username list |
-| Edit palyers'personal info | Passwords list |
-| | Total score  |
+| Prompts QR collector for the photo of the object scanned | QR collector |
+| Tell the user score of QR code | QR code scorer |
+| Add QR score from scorer to total score | total score |
+| Records hash of QR code | map |
+| Save picture or not | Geolocation  |
+| get geolocation info |  |
