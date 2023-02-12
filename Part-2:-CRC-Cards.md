@@ -1,19 +1,6 @@
-## QR Hunter
 
-### Phone Camera
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Add QR code to wallet | QR code  |
-| Scan a photo of the QR code  | Wallet  |
-|  | QR collector  |
-|  | Photo |
 
-### QR code scorer
-| Responsibilities | Collaborators |
-| ------------- | ------------- |
-| Calculate the score of the QR cdoe | QR collector  |
-|   | System  |
-
+## Player
 ### Player Profile 
 | Responsibilities | Collaborators |
 | ------------- | ------------- |
@@ -32,4 +19,50 @@
 |  | Search |
 |  | View |
 
+### Username list
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| save all usernames have created by players | Account  |
+|   | Privacy |
+|  | Player profile  |
+|  | System |
+|  | Search |
+|  | Player list |
+|  | Player profile |
 
+## QR
+### QR collector
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Scan QR codes | System |
+| Record Geolocation(YES/NO)  | Wallet  |
+| Count numbers of QR code scanned | Photo camera  |
+|  | Privacy |
+|  | Geolocation |
+|  | Map |
+|  | QR code |
+
+### Phone Camera
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Add QR code to wallet | QR code  |
+| Scan a photo of the QR code  | Wallet  |
+|  | QR collector  |
+|  | Photo |
+
+### QR code scorer
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Calculate the score of the QR cdoe | QR collector  |
+|   | System  |
+
+
+## System
+### System
+| Responsibilities | Collaborators |
+| ------------- | ------------- |
+| Prompts QR collector for the photo of the object scanned| QR collector |
+| Show Unique username | Account |
+| Display Contact information | Username list |
+| Edit palyers'personal info | Passwords list |
+| | Total score  |
